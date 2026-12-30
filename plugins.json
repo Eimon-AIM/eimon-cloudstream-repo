@@ -1,10 +1,10 @@
 [
     {
-        "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
-        "fileHash": "sha256-473195761d656e3d47a370b47d642ec50301e8f98a5298c15a246b61e4e566bb",
+        "iconUrl": "https://anikototv.bz/AnikotoTheme/assets/images/favicon.png",
+        "fileHash": "sha256-96fcea65b646ea56772286c599afd60a7a0fe987186fa494a394a1854aecb714",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Eimon-AIM/eimon-cloudstream-repo",
-        "fileSize": 131120,
+        "fileSize": 148646,
         "status": 1,
         "language": "en",
         "authors": [
@@ -14,9 +14,9 @@
             "Anime",
             "AnimeMovie"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "AniKoto",
-        "description": "AniKoto: sub/dub playback, account lists, optional sync and session diagnostics. Cloud title progress and latest-episode resume on compatible CloudStream hosts; stock-host fallback retained.",
+        "description": "AniKoto: sub/dub playback, account lists, optional sync and session diagnostics. Works with all official AniKoto domains. Cloud title progress and latest-episode resume on compatible CloudStream hosts; stock-host fallback retained.",
         "url": "https://raw.githubusercontent.com/Eimon-AIM/eimon-cloudstream-repo/builds/AniKoto.cs3",
         "name": "AniKoto"
     },
