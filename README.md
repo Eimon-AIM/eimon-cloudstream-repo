@@ -46,6 +46,12 @@ Existing saved login, audio and upload preferences are preserved; no new sign-in
 
 Install **Qrmzi** for Turkish series, movies, latest episodes and Arabic search, using the site's available video-server choices. No account or Phisher extension is required. Original HLS masters preserve available audio/subtitle tracks. Version 2 fixes Android's stricter regex parsing; unavailable uploads and broken mirrors cannot be guaranteed.
 
+## Aflam4You — live TV
+
+Install **Aflam4You** for live channels from `channel.aflam4you.net` as Cloudstream `Live` titles. No account or other extension is required. Home shows **كل القنوات** plus the site's six genre rows; search filters the directory locally. Each channel offers the site's available servers (1–4) in the player's Sources menu, covering direct HLS/DASH payloads, the rotating `_econfig` players, nested iframes, SNRT Easybroadcast events and YouTube embeds.
+
+The site itself maps some channels to the same or wrong source, and some channels have no stream on any server; the extension mirrors the site's player mapping. Several CDNs are region-restricted, so playback depends on your network.
+
 ## Updates
 
-Refresh repositories in Cloudstream to receive **AniKoto v4**. Qrmzi v2 is unchanged and the retired AniKoto Account extension remains excluded. This repository contains binaries and install manifests; source is maintained separately.
+Refresh repositories in Cloudstream to receive **AniKoto v4** and the new **Aflam4You v1** live TV extension. Qrmzi v2 is unchanged and the retired AniKoto Account extension remains excluded. This repository contains binaries and install manifests; source is maintained separately.

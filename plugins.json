@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://channel.aflam4you.net/AFLAM4YOU.png",
+        "fileHash": "sha256-e3095ad829a8c10fd22c526128eea5a45e569532c0738d2243bf1123fc696d26",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Eimon-AIM/eimon-cloudstream-repo",
+        "fileSize": 49662,
+        "status": 1,
+        "language": "ar",
+        "authors": [
+            "Aimon"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "Aflam4You",
+        "description": "AFLAM4YOU: \u0628\u062b \u0645\u0628\u0627\u0634\u0631 \u0644\u0644\u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0648\u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0629 \u0648\u0627\u0644\u0623\u062e\u0628\u0627\u0631\u064a\u0629. Arabic and international live TV channels with server selection.",
+        "url": "https://raw.githubusercontent.com/Eimon-AIM/eimon-cloudstream-repo/builds/Aflam4You.cs3",
+        "name": "Aflam4You"
+    },
+    {
         "iconUrl": "https://anikototv.bz/AnikotoTheme/assets/images/favicon.png",
         "fileHash": "sha256-96fcea65b646ea56772286c599afd60a7a0fe987186fa494a394a1854aecb714",
         "apiVersion": 1,
