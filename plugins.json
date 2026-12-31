@@ -42,10 +42,10 @@
     },
     {
         "iconUrl": "https://www.cimatn.com/favicon.ico",
-        "fileHash": "sha256-3261164df26b7690f088f311f2509331793d261c3ad5bed4223167a3afd301a5",
+        "fileHash": "sha256-a9d36c56e8f020a971feeffe43e5cbb7f6a66e221fa49b8ca60a48c03086a503",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Eimon-AIM/eimon-cloudstream-repo",
-        "fileSize": 86283,
+        "fileSize": 86432,
         "status": 1,
         "language": "ar",
         "authors": [
