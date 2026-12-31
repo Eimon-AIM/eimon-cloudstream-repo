@@ -52,6 +52,14 @@ Install **Aflam4You** for live channels from `channel.aflam4you.net` as Cloudstr
 
 The site itself maps some channels to the same or wrong source, and some channels have no stream on any server; the extension mirrors the site's player mapping. Several CDNs are region-restricted, so playback depends on your network.
 
+## CimaTn - Tunisian movies and series
+
+Install **CimaTn** for Tunisian movies and series from `www.cimatn.com`. No account or other extension is required. Home shows latest additions, most watched, Tunisian movies, Tunisian series, Ramadan 2026 and drama; Arabic search and pagination follow the site. Title pages include poster, story, year and genres, and series load the site's real episode lists.
+
+Playback mirrors the site's available video servers across its main pages and watch blogs. Bunny Stream (MediaDelivery) and signed Bunny library pages become HLS links, Wix MP4s and direct media are played directly, and Uqload.vc is unpacked at play time. YouTube, VK Video, OK.ru and Dailymotion sources use Cloudstream's built-in host extractors.
+
+Older titles that point only to the paid **artify.tn** service are intentionally not supported or bypassed; they remain in the catalogue without playback links. Dead or removed watch pages also produce no invented episodes.
+
 ## Updates
 
-Refresh repositories in Cloudstream to receive **AniKoto v4** and the new **Aflam4You v1** live TV extension. Qrmzi v2 is unchanged and the retired AniKoto Account extension remains excluded. This repository contains binaries and install manifests; source is maintained separately.
+Refresh repositories in Cloudstream to receive **AniKoto v4**, **Aflam4You v1** live TV and the new **CimaTn v1** Tunisian movies/series extension. Qrmzi v2 is unchanged and the retired AniKoto Account extension remains excluded. This repository contains binaries and install manifests; source is maintained separately.
